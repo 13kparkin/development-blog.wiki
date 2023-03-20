@@ -45,6 +45,13 @@ appears.
 1. Search
   - Searching the blog and finding articles
   - Searches can be filtered by date title description and tags.
+  1. Create
+    - User creates a search each time they search
+  2. View
+    - user can view their search history
+  3. Delete
+    - user can delete their individual searches
+
 2. Tags
   - A logged in user and owner of post can tag their posts.
 
