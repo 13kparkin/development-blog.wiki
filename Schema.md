@@ -48,8 +48,16 @@
 
 ### Search
 
-``` GET /:search ```
+``` GET /search/user/:id ```
 - Searches for articles based on keywords and filters.
+- Gets user search history
+
+``` POST /search/user/:id ```
+- Creates a search history listing
+
+``` DELETE /search/:id/user/:id ```
+- Deletes a specific listing 
+
 
 ### Tags
 
