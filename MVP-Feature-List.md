@@ -54,6 +54,6 @@ appears.
 approved file extensions.
 2. Searching articles 
    - A user can search specific articles and ask questions on those articles and get responses back in natural language
-   - Created a micro service api to handle this feature.
+     - Created a micro service api to handle this feature.
    
 
