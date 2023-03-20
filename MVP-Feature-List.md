@@ -44,6 +44,7 @@ appears.
 
 1. Search
   - Searching the blog and finding articles
+  - Searches can be filtered by date title description and tags.
 2. Tags
   - A logged in user and owner of post can tag their posts.
 
@@ -53,5 +54,6 @@ appears.
 approved file extensions.
 2. Searching articles 
    - A user can search specific articles and ask questions on those articles and get responses back in natural language
-   - Searches can be filtered by date title description and tags.
+   - Created a micro service api to handle this feature.
+   
 
