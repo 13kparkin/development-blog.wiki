@@ -31,7 +31,7 @@ appears.
 
 ## Drafts
 1. Create Drafts
-   -Unpublished posts become drafts
+   - Unpublished posts become drafts
 2. View Drafts
    - a logged in user can view their Drafts and publish them just like you would with posts if they created it
 3. Edit Draft
