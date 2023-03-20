@@ -37,7 +37,7 @@ appears.
 3. Edit Draft
    - logged in user can delete a draft just like a post if they created it
 4. Delete Draft
-  - Logged in users can delete there created drafts
+   - Logged in users can delete there created drafts
 
 
 ## Future Features
