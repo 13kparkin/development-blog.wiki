@@ -1,6 +1,7 @@
 
 # Schema
-![Screenshot 2023-03-20 at 11 24 22 PM](https://user-images.githubusercontent.com/105998439/226487428-c4807d88-5ae2-421d-b40e-f7944e2d8fe7.jpg)
+
+![Screenshot 2023-03-20 at 11 28 34 PM](https://user-images.githubusercontent.com/105998439/226487782-dad98bff-0772-442a-ba9a-41487671ea19.jpg)
 
 
 
