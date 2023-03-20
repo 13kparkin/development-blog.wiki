@@ -1,6 +1,7 @@
 
 # Schema
-![Screenshot 2023-03-20 at 8 41 24 PM](https://user-images.githubusercontent.com/105998439/226461041-8c3a84dd-404a-40bf-86b1-21202194c550.jpg)
+![Screenshot 2023-03-20 at 11 24 22 PM](https://user-images.githubusercontent.com/105998439/226486891-0655883e-d5e0-488d-ab40-8ee8e3d9aabc.jpg)
+
 
 
 ## Routes
